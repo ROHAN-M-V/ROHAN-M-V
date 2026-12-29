@@ -12,10 +12,6 @@
 
 # 💫 About Me:
 
-Started with curiosity, stayed because making things from scratch feels oddly satisfying.
-
-Most days you'll find me somewhere between writing backend APIs, tweaking frontend pixels for way too long, breaking deployments, fixing them, and then pretending it was intentional.
-
 I enjoy building things that solve actual problems — whether that's web apps, AI-powered ideas, automation experiments, or just random "what if I build this?" moments at 2 AM.
 
 Currently exploring:
